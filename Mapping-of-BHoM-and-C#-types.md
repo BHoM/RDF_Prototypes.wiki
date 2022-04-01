@@ -14,5 +14,5 @@ We can have the following mapping:
 
 | C# Numeric type | RDF |
 | ----------- | ----------- |
-| `int`      | [`xsd:integer`](http://books.xmlschemata.org/relaxng/ch19-77175.html) |
+| `int`, [`Int32`](https://docs.microsoft.com/en-us/dotnet/api/system.int32)      | [`xsd:integer`](http://books.xmlschemata.org/relaxng/ch19-77175.html) |
 | [`double`]()   | [`xsd:double`](http://books.xmlschemata.org/relaxng/ch19-77065.html) |
