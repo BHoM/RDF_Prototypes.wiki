@@ -1,5 +1,6 @@
 Welcome to the RDF_Prototypes wiki!
 
+## Getting started
 
 To get started, check the [Installation/Update instructions](https://github.com/BHoM/RDF_Prototypes/wiki/Installation-and-update-instructions).
 
