@@ -9,4 +9,4 @@ To get started, check the [Installation/Update instructions](https://github.com/
 Find them in the repo: https://github.com/BHoM/RDF_Prototypes/tree/main/Grasshopper%20examples
 
 ### C# examples
-Have a look at the visual studio solution. There is a C# console application that contains plenty of Unit tests. Check them to see which methods are available.
+Have a look at the visual studio solution. There is a C# console application that contains [Unit Tests](https://github.com/BHoM/RDF_Prototypes/tree/main/RDF_ConsoleApp/TTLTests). Check them to see which methods and workflows are available.
