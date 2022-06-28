@@ -1,5 +1,9 @@
 # Installation instructions
 
+> ### 🤖 Developers
+> You can replace step 3 and 4 with cloning and compiling the VS solution contained in this repo.  
+> There's a Post Build Event that copies the needed assemblies into the BHoM installation folder.
+
 1. Close every instance of Rhino, Excel, Revit that you have open.
 2. Run BHoM Installer, which you can download from https://bhom.xyz. When you download it, if you get any security warning, please ignore it. In your browser, choose "keep anyway". When opening the installer, please select "More info" and then "Install anyway".
 3. Download all DLL files in the [`_Assemblies](https://github.com/BHoM/RDF_Prototypes/tree/main/_Assemblies) folder from this repo. Once downloaded, check the file properties (right click -> Properties) and make sure they are "unlocked".
