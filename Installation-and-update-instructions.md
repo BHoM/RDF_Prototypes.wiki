@@ -6,7 +6,7 @@
 
 1. Close every instance of Rhino, Excel, Revit that you have open.
 2. Run BHoM Installer, which you can download from https://bhom.xyz. When you download it, if you get any security warning, please ignore it. In your browser, choose "keep anyway". When opening the installer, please select "More info" and then "Install anyway".
-3. Download all DLL files in the [`_Assemblies](https://github.com/BHoM/RDF_Prototypes/tree/main/_Assemblies) folder from this repo. Once downloaded, check the file properties (right click -> Properties) and make sure they are "unlocked".
+3. Download all DLL files of the latest (or your preferred) release [from the releases](https://github.com/BHoM/RDF_Prototypes/releases). Once downloaded, check the file properties (right click -> Properties) and make sure they are "unlocked".
 4. Copy these DLLs in your local BHoM installation folder, generally `C:\ProgramData\BHoM\Assemblies`, overriding everything if prompted. Make sure that the copied dlls are "unlocked" (see previous step) by examining a few random ones. If they're not, try the previous step again, or try using a DLL unlocker utility (google it).
 5. Install [Github Desktop](https://desktop.github.com/) if you don't have it.
 6. Clone the main BHoM repo on your machine by going in: https://github.com/BHoM/BHoM and then click the [green button "Code" -> Open Github Desktop](https://user-images.githubusercontent.com/6352844/175961105-d8e4de3f-ad3f-4610-bfeb-32b8ee51a0cc.png). This will download the main BHoM repo in some folder on your machine. From Github desktop, you can check the in which the BHoM repo is stored by clicking "Show in explorer" or pressing `CTRL+Shift+f`.
