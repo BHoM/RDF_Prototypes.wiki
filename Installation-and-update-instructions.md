@@ -1,4 +1,4 @@
-### Installation instructions
+## Installation instructions
 
 1. Close every instance of Rhino, Excel, Revit that you have open.
 2. Run BHoM Installer, which you can download from https://bhom.xyz. When you download it, if you get any security warning, please ignore it. In your browser, choose "keep anyway". When opening the installer, please select "More info" and then "Install anyway".
@@ -27,6 +27,6 @@ The following steps enable additional functionality that may be useful when crea
     - If you still have the "local repository" issue from the previous step, make sure you are specifying the correct folder in the `LocalRepositorySettings` component. See the previous step instructions. The folder path must be the path of the parent folder of the BHoM folder.
     - If you cannot see BHoM components when you open the example `.gh` file, the installation likely went wrong. Please [Uninstall BHoM from Windows control panel](https://user-images.githubusercontent.com/6352844/175970063-cc689283-52be-4db9-86a2-094a13b63d8e.png) and start from scratch.
 
-# Update instructions
+## Update instructions
 
 If you have RDF_Prototypes working on your machine but you want to update it to the latest commit, please repeat step 3 and 4.
