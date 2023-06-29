@@ -1,12 +1,5 @@
 # Installation instructions
 
-> ### 🤖 Note for Developers
-> <details>
-> You can replace step 3 and 4 with cloning and compiling the VS solution contained in this repo.
->  
-> There's a Post Build Event that copies the needed assemblies into the BHoM installation folder.
-</details>
-
 1. Close every instance of Rhino, Excel, Revit that you have open.
 2. Run BHoM Installer, which you can download from https://bhom.xyz. When you download it, if you get any security warning, please ignore it. In your browser, choose "keep anyway". When opening the installer, please select "More info" and then "Install anyway".
 3. Download the `OnlineInstaller.zip` from the new release on the [release page](https://github.com/BHoM/RDF_Prototypes/releases).
@@ -14,6 +7,13 @@
     > You may get a [windows defender message](https://github.com/BHoM/RDF_Prototypes/assets/104036071/be6b8aa5-c1f4-4b09-a7be-253d3a3fc980) that can be bypassed by [clicking on ](https://github.com/BHoM/RDF_Prototypes/assets/104036071/05e868cf-75bf-40e1-b45a-7ce6bc950dc2)
 on `More info` and `Run anyway`.  
 5. Install [Github Desktop](https://desktop.github.com/) if you don't have it. Clone the main BHoM repo on your machine by going in: https://github.com/BHoM/BHoM and then click the [green button "Code" -> Open Github Desktop](https://user-images.githubusercontent.com/6352844/175961105-d8e4de3f-ad3f-4610-bfeb-32b8ee51a0cc.png). This will download the main BHoM repo in some folder on your machine. From Github desktop, you can check the folder where the BHoM repo is stored by clicking "Show in explorer" or pressing `CTRL+Shift+F`.
+
+> ### 🤖 Note for Developers
+> <details>
+> You can replace step 3 and 4 with cloning and compiling the VS solution contained in this repo.
+>  
+> There's a Post Build Event that copies the needed assemblies into the BHoM installation folder.
+</details>
 
 ### Optional additional steps
 The following steps enable additional functionality that may be useful when creating ontologies with this toolkit.
