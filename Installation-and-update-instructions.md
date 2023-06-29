@@ -2,11 +2,11 @@
 
 1. Close every instance of Rhino, Excel, Revit that you have open.
 2. Run BHoM Installer, which you can download from https://bhom.xyz. When you download it, if you get any security warning, please ignore it. In your browser, choose "keep anyway". When opening the installer, please select "More info" and then "Install anyway".
-3. Download the `OnlineInstaller.zip` from the new release on the [release page](https://github.com/BHoM/RDF_Prototypes/releases).
-4. Unzip `OnlineInstaller.zip` anywhere and run the file **`Run_Online_installer.bat`**, which will fetch additional files from GitHub and add them to the BHoM installation folder. A [command window](https://github.com/BHoM/RDF_Prototypes/assets/104036071/a248528b-adb1-4c9b-b130-fb0a876eeeae) should pop up informing you about the progress and success of the installation. 
+3. Download the installer `zip` file from the latest release on the [release page](https://github.com/BHoM/RDF_Prototypes/releases).
+4. Unzip the `zip` file anywhere and run the file **`Run_installer.bat`**, which will fetch additional files from GitHub and add them to the BHoM installation folder. A [command window](https://github.com/BHoM/RDF_Prototypes/assets/104036071/a248528b-adb1-4c9b-b130-fb0a876eeeae) should pop up informing you about the progress and success of the installation. 
     > You may get a [windows defender message](https://github.com/BHoM/RDF_Prototypes/assets/104036071/be6b8aa5-c1f4-4b09-a7be-253d3a3fc980) that can be bypassed by [clicking on ](https://github.com/BHoM/RDF_Prototypes/assets/104036071/05e868cf-75bf-40e1-b45a-7ce6bc950dc2)
 on `More info` and `Run anyway`.  
-5. Install [Github Desktop](https://desktop.github.com/) if you don't have it. Clone the main BHoM repo on your machine by going in: https://github.com/BHoM/BHoM and then click the [green button "Code" -> Open Github Desktop](https://user-images.githubusercontent.com/6352844/175961105-d8e4de3f-ad3f-4610-bfeb-32b8ee51a0cc.png). This will download the main BHoM repo in some folder on your machine. From Github desktop, you can check the folder where the BHoM repo is stored by clicking "Show in explorer" or pressing `CTRL+Shift+F`.
+
 
 > ### 🤖 Note for Developers
 > <details>
@@ -17,6 +17,8 @@ on `More info` and `Run anyway`.
 
 ### Optional additional steps
 The following steps enable additional functionality that may be useful when creating ontologies with this toolkit.
+
+5. Install [Github Desktop](https://desktop.github.com/) if you don't have it. Clone the main BHoM repo on your machine by going in: https://github.com/BHoM/BHoM and then click the [green button "Code" -> Open Github Desktop](https://user-images.githubusercontent.com/6352844/175961105-d8e4de3f-ad3f-4610-bfeb-32b8ee51a0cc.png). This will download the main BHoM repo in some folder on your machine. From Github desktop, you can check the folder where the BHoM repo is stored by clicking "Show in explorer" or pressing `CTRL+Shift+F`.
 
 7. Go in the [Grasshopper examples folder in this repo](https://github.com/BHoM/RDF_Prototypes/tree/main/Grasshopper%20examples) and grab any Grasshopper example file and open it. 
 (https://github.com/BHoM/RDF_Prototypes/assets/104036071/015b600d-0236-4bf4-9c72-4181149c8284)
