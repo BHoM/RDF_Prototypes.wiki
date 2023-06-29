@@ -1,8 +1,8 @@
 This toolkit is still experimental. As such, it cannot be included in the BHoM Installer. However, there is demand from users that do not have the possibility to compile a visual studio solution.
 
-Therefore, we made a Release process and a related installer script to allow users to use the toolkit without much trouble. Users can read how to install and update the toolkit in the dedicated wiki page. 
+Therefore, we made a Release process and a related installer script to allow users to use the toolkit without much trouble. Users can read how to install and update the toolkit in the [dedicated wiki page](https://github.com/BHoM/RDF_Prototypes/wiki/Installation-and-update-instructions). 
 
-This page summarises the Release workflow for developers.
+This page summarises the Release workflow **for developers**.
 
 ### Release process
 
