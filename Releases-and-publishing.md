@@ -6,7 +6,7 @@ This page summarises the Release workflow for developers.
 
 ### Release process
 
-Since #112, the process is as follows:
+Since [#113](https://github.com/BHoM/RDF_Prototypes/pull/113), the process is as follows:
 
 1. Each project in the solution has build events that copy the assemblies (DLLs) in two locations:
     A) The BHoM installation folder. 
