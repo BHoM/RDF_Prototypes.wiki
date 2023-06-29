@@ -17,10 +17,12 @@ Since #112, the process is as follows:
 
 3. The above points means that anything that gets on `main` will be what gets fetched by the installer script. 
 
-4. If a change is ever needed on the installer script, the change must be done to the installer script located in the [Installer folder](https://github.com/BHoM/RDF_Prototypes/tree/main/Installer). A GitHub issue explaining the reason for the changes, a branch and a related PR must be done. When the PR is merged, the updated script must be uploaded as part of a new Release in the [Releases page](https://github.com/BHoM/RDF_Prototypes/releases).
+This means that any code change that gets merged to main will be fetched by the installer script **without the need for making a new Release in the [Releases page](https://github.com/BHoM/RDF_Prototypes/releases)**. There is only one exception to this:
 
-### Typical example when doing code changes
-The workflow is: we create a branch -> we make code changes -> we compile -> we push to the branch -> because the `gitignore` now allows to commit DLL files, the push to the branch includes not only the code changes, but also the compiled assemblies collected into the [InstallerDLLs folder](https://github.com/BHoM/RDF_Prototypes/tree/main/InstallerDLLs), which get copied there automatically through the Build Events -> when done with the branch, if the changes are approved in the related PR, we merge the branch to main.
+> :warning: If a change is ever needed on the installer script, the change must be done to the installer script located in the [Installer folder](https://github.com/BHoM/RDF_Prototypes/tree/main/Installer). A GitHub issue explaining the reason for the changes, a branch and a related PR must be done. When the PR is merged, the updated script must be uploaded as part of a new Release in the [Releases page](https://github.com/BHoM/RDF_Prototypes/releases).
+
+### Typical example of doing code changes and users downloading them
+The typical workflow is: we create a branch -> we make code changes -> we compile -> we push to the branch -> because the `gitignore` now allows to commit DLL files, the push to the branch includes not only the code changes, but also the compiled assemblies collected into the [InstallerDLLs folder](https://github.com/BHoM/RDF_Prototypes/tree/main/InstallerDLLs), which get copied there automatically through the Build Events -> when done with the branch, if the changes are approved in the related PR, we merge the branch to main.
 
 Then, when an user wants to install the latest release, they simply download the installer script from the releases page -> the installer scripts fetches the files from the [InstallerDLLs folder](https://github.com/BHoM/RDF_Prototypes/tree/main/InstallerDLLs).
 
